@@ -1,0 +1,38 @@
+name: Update LibreTV Sources
+
+on:
+  schedule:
+    # 每 6 小时自动测速更新一次（UTC 时间）
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run source speed check
+        run: |
+          python check_sources.py --config candidates.json --output-dir output --timeout 8 --workers 12
+
+      - name: Commit updated subscription
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/libretv-sources.json output/report.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: 自动测速更新 LibreTV 订阅源"
+            git push
+          fi
