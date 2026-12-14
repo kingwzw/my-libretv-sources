@@ -1,0 +1,33 @@
+{
+  "name": "我的自建精选影视与直播源",
+  "upstreamSubscriptions": [
+    "https://raw.githubusercontent.com/haojun19980728-prog/libretv-source-list/main/libretv-sources.json"
+  ],
+  "sources": [
+    {
+      "name": "非凡资源",
+      "url": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "百度资源",
+      "url": "https://apibdzy.com/api.php/provide/vod",
+      "isAdult": false
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "IPTV-org 中国频道",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "name": "IPTV-org 中文频道",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+    }
+  ]
+}
