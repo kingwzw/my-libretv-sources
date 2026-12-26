@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T22:39:16+00:00",
+  "updatedAt": "2026-12-26T05:21:36+00:00",
   "summary": {
     "vodTotal": 43,
-    "vodPassed": 32,
+    "vodPassed": 34,
     "liveTotal": 3,
     "livePassed": 3
   },
@@ -11,224 +11,238 @@
       "name": "金鹰资源",
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
       "ok": true,
-      "latencyMs": 38.5,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬金鹰点播",
-      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "ok": true,
-      "latencyMs": 70.9,
+      "latencyMs": 48.6,
       "reason": "OK"
     },
     {
       "name": "🎬极速资源",
       "url": "https://jszyapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 84.7,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬红牛资源",
-      "url": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 92.8,
-      "reason": "OK"
-    },
-    {
-      "name": "虎牙",
-      "url": "https://www.huyaapi.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 96.1,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬无尽资源",
-      "url": "https://api.wujinapi.me/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 138.7,
+      "latencyMs": 121.7,
       "reason": "OK"
     },
     {
       "name": "光速资源",
       "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
       "ok": true,
-      "latencyMs": 147.3,
+      "latencyMs": 156.1,
       "reason": "OK"
     },
     {
-      "name": "紅牛資源",
-      "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "name": "虎牙",
+      "url": "https://www.huyaapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 182.1,
+      "latencyMs": 163.5,
       "reason": "OK"
     },
     {
-      "name": "🎬iKun资源",
-      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "name": "🎬金鹰点播",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "ok": true,
-      "latencyMs": 197.1,
+      "latencyMs": 171.6,
       "reason": "OK"
     },
     {
-      "name": "🎬魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "🎬无尽资源",
+      "url": "https://api.wujinapi.me/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 210.3,
+      "latencyMs": 201.5,
       "reason": "OK"
     },
     {
       "name": "🎬光速资源",
       "url": "https://api.guangsuapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 222.0,
+      "latencyMs": 203.5,
       "reason": "OK"
     },
     {
-      "name": "🎬新浪资源",
-      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "name": "🎬红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 298.8,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 332.8,
-      "reason": "OK"
-    },
-    {
-      "name": "最大",
-      "url": "http://zuidazy.me/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 368.6,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬U酷影视",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 395.9,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬360 资源",
-      "url": "https://360zyzz.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 397.1,
-      "reason": "OK"
-    },
-    {
-      "name": "非凡资源（备用）",
-      "url": "https://ffzy5.tv/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 454.1,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬暴风资源",
-      "url": "https://bfzy2.tv/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 458.1,
-      "reason": "OK"
-    },
-    {
-      "name": "U酷",
-      "url": "https://api.ukuapi.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 463.9,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 540.7,
-      "reason": "OK"
-    },
-    {
-      "name": "🎬魔都动漫",
-      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "ok": true,
-      "latencyMs": 591.7,
+      "latencyMs": 275.4,
       "reason": "OK"
     },
     {
       "name": "🎬豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 762.2,
+      "latencyMs": 314.7,
       "reason": "OK"
     },
     {
-      "name": "🎬速播资源",
-      "url": "https://subocaiji.com/api.php/provide/vod",
+      "name": "🎬iKun资源",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 953.2,
+      "latencyMs": 339.0,
       "reason": "OK"
     },
     {
-      "name": "量子資源",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "name": "🎬最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 971.8,
+      "latencyMs": 376.6,
       "reason": "OK"
     },
     {
-      "name": "🎬非凡资源",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "name": "🎬U酷影视",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1290.4,
+      "latencyMs": 390.7,
+      "reason": "OK"
+    },
+    {
+      "name": "最大",
+      "url": "http://zuidazy.me/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 391.2,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬360 资源",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 422.6,
+      "reason": "OK"
+    },
+    {
+      "name": "U酷",
+      "url": "https://api.ukuapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 450.9,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬暴风资源",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 532.6,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 541.9,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 570.5,
+      "reason": "OK"
+    },
+    {
+      "name": "紅牛資源",
+      "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "ok": true,
+      "latencyMs": 583.3,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬魔都动漫",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 695.6,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "ok": true,
+      "latencyMs": 696.0,
       "reason": "OK"
     },
     {
       "name": "优质资源",
       "url": "https://api.yyzy-tv.vip/inc/apijson.php",
       "ok": true,
-      "latencyMs": 1377.2,
+      "latencyMs": 806.7,
       "reason": "OK"
     },
     {
-      "name": "非凡资源",
-      "url": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "name": "🎬速播资源",
+      "url": "https://subocaiji.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1387.2,
+      "latencyMs": 1004.6,
+      "reason": "OK"
+    },
+    {
+      "name": "量子資源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "ok": true,
+      "latencyMs": 1014.4,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 1078.4,
       "reason": "OK"
     },
     {
       "name": "艾旦影视",
       "url": "http://lovedan.net/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1487.9,
+      "latencyMs": 1115.7,
       "reason": "OK"
     },
     {
-      "name": "量子资源",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "非凡资源",
+      "url": "https://cj.ffzyapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1511.6,
+      "latencyMs": 1233.2,
       "reason": "OK"
     },
     {
       "name": "🎬量子资源",
       "url": "https://cj.lzcaiji.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1557.6,
+      "latencyMs": 1534.3,
+      "reason": "OK"
+    },
+    {
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 1611.0,
+      "reason": "OK"
+    },
+    {
+      "name": "非凡资源（备用）",
+      "url": "https://ffzy5.tv/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 1636.2,
       "reason": "OK"
     },
     {
       "name": "🎬茅台资源",
       "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 1862.1,
+      "latencyMs": 1732.7,
+      "reason": "OK"
+    },
+    {
+      "name": "360",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 1828.0,
       "reason": "OK"
     },
     {
       "name": "🎬如意资源",
       "url": "https://cj.rycjapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 2207.7,
+      "latencyMs": 2425.8,
+      "reason": "OK"
+    },
+    {
+      "name": "🎬-爱奇艺-",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "ok": true,
+      "latencyMs": 3149.6,
       "reason": "OK"
     },
     {
@@ -253,18 +267,18 @@
       "reason": "Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "name": "🎬飘零资源",
-      "url": "https://p2100.net/api.php/provide/vod",
-      "ok": false,
-      "latencyMs": null,
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
       "name": "🎬猫眼资源",
       "url": "https://api.maoyanapi.top/api.php/provide/vod",
       "ok": false,
       "latencyMs": null,
       "reason": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "name": "🎬飘零资源",
+      "url": "https://p2100.net/api.php/provide/vod",
+      "ok": false,
+      "latencyMs": null,
+      "reason": "HTTP Error 403: Forbidden"
     },
     {
       "name": "🎬旺旺资源",
@@ -293,42 +307,28 @@
       "ok": false,
       "latencyMs": null,
       "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "name": "🎬-爱奇艺-",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
-      "ok": false,
-      "latencyMs": null,
-      "reason": "The read operation timed out"
-    },
-    {
-      "name": "360",
-      "url": "https://360zy.com/api.php/provide/vod",
-      "ok": false,
-      "latencyMs": null,
-      "reason": "The read operation timed out"
     }
   ],
   "liveDetails": [
     {
-      "name": "IPTV-org 中文频道",
-      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "name": "港澳台及海外 · YueChan",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
       "ok": true,
-      "latencyMs": 31.6,
+      "latencyMs": 66.5,
       "reason": "OK"
     },
     {
       "name": "IPTV-org 中国频道",
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
-      "latencyMs": 39.3,
+      "latencyMs": 99.8,
       "reason": "OK"
     },
     {
-      "name": "港澳台及海外 · YueChan",
-      "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
+      "name": "IPTV-org 中文频道",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "latencyMs": 71.4,
+      "latencyMs": 127.4,
       "reason": "OK"
     }
   ]
