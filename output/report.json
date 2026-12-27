@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:35:48+00:00",
+  "updatedAt": "2026-12-27T05:07:57+00:00",
   "summary": {
     "vodTotal": 3,
     "vodPassed": 2,
@@ -11,14 +11,14 @@
       "name": "非凡资源",
       "url": "https://cj.ffzyapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 963.2,
+      "latencyMs": 1028.1,
       "reason": "OK"
     },
     {
       "name": "量子资源",
       "url": "https://cj.lziapi.com/api.php/provide/vod",
       "ok": true,
-      "latencyMs": 9150.0,
+      "latencyMs": 1665.7,
       "reason": "OK"
     },
     {
@@ -31,17 +31,17 @@
   ],
   "liveDetails": [
     {
-      "name": "IPTV-org 中国频道",
-      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-      "ok": true,
-      "latencyMs": 43.3,
-      "reason": "OK"
-    },
-    {
       "name": "IPTV-org 中文频道",
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
-      "latencyMs": 48.3,
+      "latencyMs": 309.5,
+      "reason": "OK"
+    },
+    {
+      "name": "IPTV-org 中国频道",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "ok": true,
+      "latencyMs": 390.3,
       "reason": "OK"
     }
   ]
